@@ -17,6 +17,7 @@ h1 { font-size:13px; font-weight:500; letter-spacing:0.14em; text-transform:uppe
 .artist img { width:100%; aspect-ratio:16/9; object-fit:cover; display:block; margin-bottom:28px; }
 .artist h2 { font-size:24px; font-weight:500; margin-bottom:12px; }
 .links a { margin-right:18px; font-size:15px; }
+.sub { font-size:13px; font-weight:500; letter-spacing:0.14em; text-transform:uppercase; color:var(--muted); margin:56px 0 20px; }
 .grid { display:grid; grid-template-columns:repeat(4,1fr); gap:24px; }
 .grid img { width:100%; aspect-ratio:1; object-fit:cover; display:block; margin-bottom:12px; }
 .grid .t { font-weight:500; }
